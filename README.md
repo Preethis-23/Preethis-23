@@ -120,7 +120,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Preethis-23/sense-ML"><strong>𝐬𝐞𝐧𝐬𝐞-𝐌𝐋</strong></a> &nbsp;
-      <a href="https://sense-ml.onrender.com/"><img src="https://img.shields.io/badge/LIVE-0EA5E9?style=flat-square&logo=render&logoColor=white" alt="Live App" /></a><br />
+      <a href="https://sense-ml.onrender.com/workspace/"><img src="https://img.shields.io/badge/LIVE-0EA5E9?style=flat-square&logo=render&logoColor=white" alt="Live App" /></a><br />
       <sub>End-to-end automated machine learning platform handling data preprocessing, feature engineering, model evaluation benchmarks, and interactive inference deployment.</sub><br /><br />
       <code>Python</code> <code>Scikit-Learn</code> <code>TensorFlow</code> <code>FastAPI</code> <code>ML Pipelines</code>
     </td>
